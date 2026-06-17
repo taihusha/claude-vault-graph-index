@@ -1,0 +1,11 @@
+# Generated index files (built per vault)
+vault_index.json
+vault_index__*.json
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
